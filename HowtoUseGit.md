@@ -1,7 +1,7 @@
-# Howto Use Git
+# How to Use Git
 
 # NOTE
-一个更新的版本维护在 [这里](http://wiki-awesome.rhcloud.com/index.php/Git)。
+一个更新的版本维护在 [这里](https://github.com/alick/mywiki/wiki/git)。
 
 # git 初始配置
 
@@ -189,4 +189,4 @@ tortoiseGit，类似tortoiseSVN。
 切勿认为这么简单的介绍就够了。看一个电子教程是很有用有必要的。
 
 有一些中文文档也是很不错的。链接参见
-http://learn.tsinghua.edu.cn:8080/2008011211/html/git.html
+<http://learn.tsinghua.edu.cn:8080/2008011211/html/git.html>
